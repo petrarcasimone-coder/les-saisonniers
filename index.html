@@ -38,7 +38,7 @@ async function initZurichMap(){
  const stops=[
  {route:1,n:1,title:"Kaserneareal",query:"Kasernenareal Zürich",description:"Parcours 1 · Kaserneareal"},
  {route:1,n:2,title:"Militärstrasse / Kanonengasse",query:"Kanonengasse 1 Zürich",description:"Parcours 1 · Croisement Militärstrasse / Kanonengasse"},
- {route:1,n:3,title:"Brauerstrasse / Kurzgasse",query:"Kurzgasse 1 Zürich",description:"Parcours 1 · Croisement Brauerstrasse / Kurzgasse"},
+ {route:1,n:3,title:"Brauerstrasse / Kurzgasse",query:"Kurzgasse 1 Zürich",coordinates:[8.527722222222224,47.377361111111114],description:"Parcours 1 · Croisement Brauerstrasse / Kurzgasse"},
  {route:1,n:4,title:"Feldstrasse / Missione Cattolica",query:"Feldstrasse 109 Zürich",description:"Parcours 1 · En face de la Missione Cattolica"},
  {route:1,n:5,title:"CATIA / Radio LoRa",query:"Militärstrasse 85a Zürich",description:"Parcours 1 · CATIA / Radio LoRa"},
  {route:2,n:1,title:"Schulhaus Ämtler",query:"Bertastrasse 50 Zürich",description:"Parcours 2 · École Ämtler près du Goldbrunnenplatz"},
@@ -55,7 +55,7 @@ async function initZurichMap(){
  const bounds=new maplibregl.LngLatBounds();let count=0;const failed=[];
  await Promise.all(stops.map(async st=>{
   try{
-   const pos=await lookup(st.query);
+   const pos=st.coordinates ?? await lookup(st.query);
    if(mapInstance!==currentMap)return;
    const marker=document.createElement("button");marker.className="station-marker";marker.style.background=st.route===1?"#ad4c3c":"#386c96";marker.textContent=st.n;
    marker.setAttribute("aria-label","Parcours "+st.route+", station "+st.n+" : "+st.title);
