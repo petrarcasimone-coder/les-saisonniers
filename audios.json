@@ -1,0 +1,87 @@
+[
+  {
+    "id": "catia_01",
+    "title": "Le départ et l’arrivée en Suisse",
+    "file": "catia_01_arrivee.mp3",
+    "speaker": "Catia Porri",
+    "language": "gsw",
+    "languageLabel": "Suisse allemand",
+    "description": "Les raisons du départ d’Italie, l’arrivée à Zurich et les premières expériences à l’école.",
+    "tags": [
+      "Migration et arrivée",
+      "Famille et enfance",
+      "Logement",
+      "Discrimination",
+      "École et formation"
+    ],
+    "transcript": null
+  },
+  {
+    "id": "catia_02",
+    "title": "Vivre avec le statut de saisonnier",
+    "file": "catia_02_statut_saisonnier.mp3",
+    "speaker": "Catia Porri",
+    "language": "gsw",
+    "languageLabel": "Suisse allemand",
+    "description": "Les restrictions du permis saisonnier, le logement et les contrôles de la police des étrangers.",
+    "tags": [
+      "Statut de saisonnier",
+      "Droits et politique",
+      "Travail",
+      "Logement",
+      "Famille et enfance"
+    ],
+    "transcript": null
+  },
+  {
+    "id": "catia_03",
+    "title": "Une enfance cachée",
+    "file": "catia_03_enfance_cachee.mp3",
+    "speaker": "Catia Porri",
+    "language": "gsw",
+    "languageLabel": "Suisse allemand",
+    "description": "La vie quotidienne d’une enfant contrainte de rester cachée.",
+    "tags": [
+      "Famille et enfance",
+      "Enfants cachés",
+      "Logement",
+      "Droits et politique",
+      "Statut de saisonnier"
+    ],
+    "transcript": null
+  },
+  {
+    "id": "catia_04",
+    "title": "Grandir et apprendre à l’école suisse",
+    "file": "catia_04_ecole.mp3",
+    "speaker": "Catia Porri",
+    "language": "gsw",
+    "languageLabel": "Suisse allemand",
+    "description": "Les obstacles linguistiques et scolaires rencontrés par Catia.",
+    "tags": [
+      "École et formation",
+      "Langue et intégration",
+      "Discrimination",
+      "Famille et enfance",
+      "Égalité des chances"
+    ],
+    "transcript": null
+  },
+  {
+    "id": "catia_05",
+    "title": "Se battre pour son avenir professionnel",
+    "file": "catia_05_avenir_professionnel.mp3",
+    "speaker": "Catia Porri",
+    "language": "gsw",
+    "languageLabel": "Suisse allemand",
+    "description": "Les difficultés d’accès à la formation artistique et à un apprentissage de photographe.",
+    "tags": [
+      "École et formation",
+      "Égalité des chances",
+      "Discrimination",
+      "Travail",
+      "Droits et politique"
+    ],
+    "transcript": null
+  }
+]
