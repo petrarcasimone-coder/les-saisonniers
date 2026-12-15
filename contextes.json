@@ -1,0 +1,83 @@
+{
+  "source": {
+    "author": "Flavia Grossmann",
+    "title": "Das ‹Saisonnierstatut› und die versteckten Kinder",
+    "book": "Francesca Petrarca, No grazie, non fumo",
+    "publisher": "edition clandestin",
+    "year": 2022,
+    "pages": "29–30",
+    "url": "https://www.edition-clandestin.ch/buecher/f21d4ef8-f624-4aba-a7b4-ad3e40098963"
+  },
+  "items": {
+    "rotation": {
+      "fr": [
+        "Le système de rotation",
+        "Depuis 1934, la politique migratoire suisse reposait sur un système de rotation. Des autorisations temporaires, notamment saisonnières ou annuelles, permettaient de renouveler la main-d’œuvre étrangère. Ce système visait à limiter son installation durable et à permettre son renvoi en période de crise économique."
+      ],
+      "de": [
+        "Das Rotationssystem",
+        "Seit 1934 beruhte die schweizerische Migrationspolitik auf einem Rotationsmodell. Befristete Saison- und Jahresbewilligungen ermöglichten einen regelmässigen Wechsel der ausländischen Arbeitskräfte. Das Modell sollte ihre dauerhafte Niederlassung begrenzen und ihre Entlassung in wirtschaftlichen Krisen erleichtern."
+      ],
+      "it": [
+        "Il sistema di rotazione",
+        "Dal 1934 la politica migratoria svizzera si basava su un sistema di rotazione. I permessi temporanei, stagionali o annuali, consentivano il ricambio della manodopera straniera. Il sistema mirava a limitarne l’insediamento permanente e a facilitarne il rimpatrio in caso di crisi economica."
+      ]
+    },
+    "famille": {
+      "fr": [
+        "Le regroupement familial",
+        "L’accord entre la Suisse et l’Italie de 1964 améliora les possibilités de regroupement familial pour les titulaires d’un permis annuel : le délai passa de trois ans à dix-huit mois, sous certaines conditions. En revanche, le regroupement familial restait interdit aux titulaires d’un permis saisonnier."
+      ],
+      "de": [
+        "Der Familiennachzug",
+        "Das Abkommen zwischen der Schweiz und Italien von 1964 verbesserte den Familiennachzug für Personen mit Jahresbewilligung: Die Wartefrist verkürzte sich unter bestimmten Bedingungen von drei Jahren auf achtzehn Monate. Für Personen mit Saisonbewilligung blieb der Familiennachzug hingegen ausgeschlossen."
+      ],
+      "it": [
+        "Il ricongiungimento familiare",
+        "L’accordo tra Svizzera e Italia del 1964 migliorò le possibilità di ricongiungimento familiare per i titolari di un permesso annuale: a determinate condizioni, l’attesa passò da tre anni a diciotto mesi. Il ricongiungimento rimase invece vietato ai titolari di un permesso stagionale."
+      ]
+    },
+    "logement": {
+      "fr": [
+        "La crise du logement",
+        "Dans les années 1960, la pénurie de logements compliquait le regroupement familial. Les familles autorisées à déposer une demande devaient disposer d’un logement adéquat. Lorsque les deux parents travaillaient, ils devaient également prouver que leurs enfants seraient pris en charge. Ces conditions étaient difficiles à remplir."
+      ],
+      "de": [
+        "Die Wohnungsnot",
+        "In den 1960er-Jahren erschwerte die Wohnungsnot den Familiennachzug. Familien, die ein Gesuch stellen durften, mussten eine angemessene Wohnung nachweisen. Waren beide Eltern berufstätig, mussten sie zudem eine Kinderbetreuung nachweisen. Diese Bedingungen waren schwer zu erfüllen."
+      ],
+      "it": [
+        "La crisi degli alloggi",
+        "Negli anni Sessanta la carenza di alloggi ostacolava il ricongiungimento familiare. Le famiglie autorizzate a presentare una domanda dovevano disporre di un’abitazione adeguata. Se entrambi i genitori lavoravano, dovevano inoltre dimostrare di avere una soluzione per la custodia dei figli. Queste condizioni erano difficili da soddisfare."
+      ]
+    },
+    "enfants": {
+      "fr": [
+        "Les enfants séparés de leurs parents",
+        "De nombreux enfants grandissaient en Italie sans leurs parents ou faisaient des allers-retours entre les deux pays. La séparation familiale était liée aux restrictions du droit de séjour et aux difficultés de logement et de garde des enfants."
+      ],
+      "de": [
+        "Von ihren Eltern getrennte Kinder",
+        "Viele Kinder wuchsen ohne ihre Eltern in Italien auf oder wechselten zwischen beiden Ländern hin und her. Die Familientrennung hing mit den aufenthaltsrechtlichen Einschränkungen sowie den Schwierigkeiten bei Wohnungssuche und Kinderbetreuung zusammen."
+      ],
+      "it": [
+        "I figli separati dai genitori",
+        "Molti bambini crescevano in Italia senza i genitori oppure si spostavano tra i due Paesi. La separazione familiare era legata alle restrizioni del diritto di soggiorno e alle difficoltà nel trovare un alloggio e una soluzione per la custodia dei figli."
+      ]
+    },
+    "asili": {
+      "fr": [
+        "Les asili",
+        "Les bas salaires obligeaient souvent les deux parents à travailler. Les possibilités de garde étaient pourtant limitées. Des institutions italiennes, notamment la Missione cattolica, ont contribué à combler ce manque en ouvrant des structures d’accueil appelées asili."
+      ],
+      "de": [
+        "Die asili",
+        "Wegen tiefer Löhne mussten häufig beide Eltern arbeiten. Betreuungsangebote waren jedoch knapp. Italienische Institutionen, insbesondere die Missione cattolica, halfen diese Lücke zu schliessen, indem sie sogenannte asili eröffneten."
+      ],
+      "it": [
+        "Gli asili",
+        "I salari bassi costringevano spesso entrambi i genitori a lavorare. Le strutture per l’infanzia erano però insufficienti. Istituzioni italiane, in particolare la Missione cattolica, contribuirono a colmare questa lacuna aprendo i cosiddetti asili."
+      ]
+    }
+  }
+}
